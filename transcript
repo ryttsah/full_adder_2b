@@ -1,22 +1,15 @@
-# Compile of half_adder.v was successful.
-# Compile of tb_half_adder.v was successful.
-# Compile of full_adder.v was successful.
-# Compile of tb_full_adder.v was successful.
-# Compile of full_adder_2b.v was successful.
-# Compile of tb_full_adder_2b.v was successful.
-# 6 compiles, 0 failed with no errors.
-vsim work.tb_full_adder_2b
-# vsim work.tb_full_adder_2b 
-# Start time: 11:07:14 on May 07,2026
-# Loading work.tb_full_adder_2b
-# Loading work.full_adder_2b
+vsim work.tb_full_adder_4b
+# vsim work.tb_full_adder_4b 
+# Start time: 12:25:49 on May 07,2026
+# Loading work.tb_full_adder_4b
+# Loading work.full_adder_4b
 # Loading work.half_adder
 # Loading work.full_adder
-add wave -position insertpoint  \
-sim:/tb_full_adder_2b/A \
-sim:/tb_full_adder_2b/B \
-sim:/tb_full_adder_2b/S
+# Loading work.full_adder_2nd
+# Loading work.full_adder_3rd
+add wave -position end  sim:/tb_full_adder_4b/A
+add wave -position end  sim:/tb_full_adder_4b/B
+add wave -position end  sim:/tb_full_adder_4b/S
 run -all
-write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/FPGA_Demo/TO9/full_adder_2b/fa_2b_wave.do
-# End time: 11:22:16 on May 07,2026, Elapsed time: 0:15:02
-# Errors: 0, Warnings: 5
+# End time: 12:28:20 on May 07,2026, Elapsed time: 0:02:31
+# Errors: 0, Warnings: 1

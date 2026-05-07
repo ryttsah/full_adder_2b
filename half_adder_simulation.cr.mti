@@ -1,9 +1,9 @@
-C:/FPGA_Demo/TO9/full_adder_2b/full_adder_2b.v {1 {vlog -work work -stats=none C:/FPGA_Demo/TO9/full_adder_2b/full_adder_2b.v
+C:/FPGA_Demo/TO9/full_adder_2b/half_adder.v {1 {vlog -work work -stats=none C:/FPGA_Demo/TO9/full_adder_2b/half_adder.v
 Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
--- Compiling module full_adder_2b
+-- Compiling module half_adder
 
 Top level modules:
-	full_adder_2b
+	half_adder
 
 } {} {}} C:/FPGA_Demo/TO9/full_adder_2b/full_adder.v {1 {vlog -work work -stats=none C:/FPGA_Demo/TO9/full_adder_2b/full_adder.v
 Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
@@ -12,12 +12,12 @@ Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 
 Top level modules:
 	full_adder
 
-} {} {}} C:/FPGA_Demo/TO9/full_adder_2b/half_adder.v {1 {vlog -work work -stats=none C:/FPGA_Demo/TO9/full_adder_2b/half_adder.v
+} {} {}} C:/FPGA_Demo/TO9/full_adder_2b/tb_half_adder.v {1 {vlog -work work -stats=none C:/FPGA_Demo/TO9/full_adder_2b/tb_half_adder.v
 Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
--- Compiling module half_adder
+-- Compiling module tb_half_adder
 
 Top level modules:
-	half_adder
+	tb_half_adder
 
 } {} {}} C:/FPGA_Demo/TO9/full_adder_2b/tb_full_adder.v {1 {vlog -work work -stats=none C:/FPGA_Demo/TO9/full_adder_2b/tb_full_adder.v
 Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
@@ -25,12 +25,5 @@ Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 
 
 Top level modules:
 	tb_full_adder
-
-} {} {}} C:/FPGA_Demo/TO9/full_adder_2b/tb_half_adder.v {1 {vlog -work work -stats=none C:/FPGA_Demo/TO9/full_adder_2b/tb_half_adder.v
-Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
--- Compiling module tb_half_adder
-
-Top level modules:
-	tb_half_adder
 
 } {} {}}

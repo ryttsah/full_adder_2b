@@ -16,10 +16,10 @@ Design Engineer:
 
 module full_adder_2b(S, A, B);
 
-	input  [1:0] A;
-	input  [1:0] B;
-	output [2:0] S;
-	wire		 	 W;
+	input  [3:0] A;
+	input  [3:0] B;
+	output [4:0] S;
+	wire	 [2:0] W;
 	
 	half_adder ha(
 		.carry (W), 
@@ -30,6 +30,22 @@ module full_adder_2b(S, A, B);
 	
 	
 	full_adder fa(
+		.cout	 (S[2]), 
+		.sum	 (S[1]), 
+		.A	 	 (A[1]), 
+		.B		 (B[1]),
+		.cin	 (W)
+	);
+	
+	full_adder_2nd fa2(
+		.cout	 (S[2]), 
+		.sum	 (S[1]), 
+		.A	 	 (A[1]), 
+		.B		 (B[1]),
+		.cin	 (W)
+	);
+	
+	full_adder_3rd fa3(
 		.cout	 (S[2]), 
 		.sum	 (S[1]), 
 		.A	 	 (A[1]), 
