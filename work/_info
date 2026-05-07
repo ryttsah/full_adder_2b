@@ -1,0 +1,149 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vfull_adder
+Z0 !s110 1778123211
+!i10b 1
+!s100 _SDBfn9oBlRdWPb`z^TcX0
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ib4CKZPBNCVhMb0O=cAK:V1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/FPGA_Demo/TO9/full_adder_2b
+w1778120620
+8C:/FPGA_Demo/TO9/full_adder_2b/full_adder.v
+FC:/FPGA_Demo/TO9/full_adder_2b/full_adder.v
+!i122 32
+Z4 L0 17 24
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1778123211.000000
+!s107 C:/FPGA_Demo/TO9/full_adder_2b/full_adder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/FPGA_Demo/TO9/full_adder_2b/full_adder.v|
+!i113 1
+Z7 o-work work
+Z8 tCvgOpt 0
+vfull_adder_2b
+R0
+!i10b 1
+!s100 8f2QD[14kXM:??GbbWJNe1
+R1
+IZ9RU8:5YK[V^>2=AmR3ab0
+R2
+R3
+w1778121343
+8C:/FPGA_Demo/TO9/full_adder_2b/full_adder_2b.v
+FC:/FPGA_Demo/TO9/full_adder_2b/full_adder_2b.v
+!i122 34
+L0 17 25
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/FPGA_Demo/TO9/full_adder_2b/full_adder_2b.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/FPGA_Demo/TO9/full_adder_2b/full_adder_2b.v|
+!i113 1
+R7
+R8
+vhalf_adder
+!s110 1778123210
+!i10b 1
+!s100 <@8RSXc9ekH5X5EJn[2kF2
+R1
+IPHM7gDOaI>Vg1oPeH<CKX3
+R2
+R3
+w1778117419
+8C:/FPGA_Demo/TO9/full_adder_2b/half_adder.v
+FC:/FPGA_Demo/TO9/full_adder_2b/half_adder.v
+!i122 30
+L0 17 19
+R5
+r1
+!s85 0
+31
+Z9 !s108 1778123210.000000
+!s107 C:/FPGA_Demo/TO9/full_adder_2b/half_adder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/FPGA_Demo/TO9/full_adder_2b/half_adder.v|
+!i113 1
+R7
+R8
+vtb_full_adder
+R0
+!i10b 1
+!s100 Gob>DSz1k0a:Z8z6BL30:2
+R1
+IZYJGj7H`gf2EPFmCYn2I^0
+R2
+R3
+w1778120611
+8C:/FPGA_Demo/TO9/full_adder_2b/tb_full_adder.v
+FC:/FPGA_Demo/TO9/full_adder_2b/tb_full_adder.v
+!i122 33
+L0 17 30
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/FPGA_Demo/TO9/full_adder_2b/tb_full_adder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/FPGA_Demo/TO9/full_adder_2b/tb_full_adder.v|
+!i113 1
+R7
+R8
+vtb_full_adder_2b
+R0
+!i10b 1
+!s100 =]D[W^_W<4Mij_@^8>N2o3
+R1
+IfLQ_;]o8_[UbcjgUJXe1G3
+R2
+R3
+w1778123077
+8C:/FPGA_Demo/TO9/full_adder_2b/tb_full_adder_2b.v
+FC:/FPGA_Demo/TO9/full_adder_2b/tb_full_adder_2b.v
+!i122 35
+L0 17 28
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/FPGA_Demo/TO9/full_adder_2b/tb_full_adder_2b.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/FPGA_Demo/TO9/full_adder_2b/tb_full_adder_2b.v|
+!i113 1
+R7
+R8
+vtb_half_adder
+R0
+!i10b 1
+!s100 _B4Qh4kBQ5_gKlHVg657B0
+R1
+IS=zMXflDj5ABI]JUA3G502
+R2
+R3
+w1778118189
+8C:/FPGA_Demo/TO9/full_adder_2b/tb_half_adder.v
+FC:/FPGA_Demo/TO9/full_adder_2b/tb_half_adder.v
+!i122 31
+R4
+R5
+r1
+!s85 0
+31
+R9
+!s107 C:/FPGA_Demo/TO9/full_adder_2b/tb_half_adder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/FPGA_Demo/TO9/full_adder_2b/tb_half_adder.v|
+!i113 1
+R7
+R8
